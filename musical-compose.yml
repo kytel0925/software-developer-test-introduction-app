@@ -1,0 +1,7 @@
+services:
+  musical-lake:
+    image: oven/bun:latest
+    volumes:
+      - ./:/app
+    working_dir: /app/musical-lake
+    entrypoint: bun index.ts
