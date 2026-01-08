@@ -44,7 +44,14 @@ When delivering the code, please keep in mind the following practices:
 
 ## Installation and Execution
 
-1º Run the solution and input an animal sound
+1º Run the solution
 ```bash
   docker compose -f musical-compose.yml run musical-lake
 ```
+
+2º The program should ask for an input, insert correct or incorrect sound and check the output
+```bash
+  Sound:
+  > 
+```
+
