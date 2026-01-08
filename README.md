@@ -42,9 +42,9 @@ When delivering the code, please keep in mind the following practices:
 * Update this **README** to include the instructions for setting up and running the application.
 * The code must be written in English.
 
-## Installation and Execution (example)
+## Installation and Execution
 
-1º Run the solution and wait for the response
+1º Run the solution and input an animal sound
 ```bash
-  docker compose up
+  docker compose -f musical-compose.yml run musical-lake
 ```
